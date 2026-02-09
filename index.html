@@ -1,0 +1,487 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rose Johnson - Compensation Specialist</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #f8fafc;
+            color: #334155;
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        .cv-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e3a5f 0%, #2563eb 100%);
+            color: white;
+            padding: 2.5rem;
+            text-align: center;
+        }
+
+        .name {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.025em;
+        }
+
+        .title {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #bfdbfe;
+            margin-bottom: 1.25rem;
+        }
+
+        .contact-bar {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            font-size: 0.9rem;
+            color: #dbeafe;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .main-content {
+            padding: 2rem 2.5rem;
+            display: grid;
+            grid-template-columns: 1fr 280px;
+            gap: 2rem;
+        }
+
+        .left-column {
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .right-column {
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .section {
+            position: relative;
+        }
+
+        .section-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #1e293b;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .section-title::before {
+            content: '';
+            width: 3px;
+            height: 1.25rem;
+            background: #2563eb;
+            border-radius: 2px;
+        }
+
+        .summary-box {
+            background: #eff6ff;
+            border-left: 3px solid #2563eb;
+            padding: 1rem 1.25rem;
+            border-radius: 0 8px 8px 0;
+            font-size: 0.95rem;
+            color: #1e40af;
+            line-height: 1.7;
+        }
+
+        .experience-item {
+            margin-bottom: 1.25rem;
+            padding-left: 1rem;
+            border-left: 2px solid #e2e8f0;
+        }
+
+        .experience-item:hover {
+            border-left-color: #2563eb;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.25rem;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .job-title {
+            font-weight: 600;
+            color: #1e293b;
+            font-size: 1rem;
+        }
+
+        .job-date {
+            font-size: 0.85rem;
+            color: #64748b;
+            font-weight: 500;
+        }
+
+        .company {
+            color: #475569;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .job-description {
+            font-size: 0.9rem;
+            color: #475569;
+            line-height: 1.7;
+        }
+
+        .job-description ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .job-description li {
+            position: relative;
+            padding-left: 1.1rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .job-description li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: #2563eb;
+            font-size: 0.8rem;
+        }
+
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .skill-tag {
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 0.35rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            border: 1px solid #bfdbfe;
+        }
+
+        .skill-tag.highlight {
+            background: #1e3a5f;
+            color: white;
+            border-color: #1e3a5f;
+        }
+
+        .education-item {
+            margin-bottom: 1rem;
+        }
+
+        .degree {
+            font-weight: 600;
+            color: #1e293b;
+            font-size: 0.95rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .school {
+            font-size: 0.85rem;
+            color: #64748b;
+            line-height: 1.5;
+        }
+
+        .cert-item {
+            background: #f0fdf4;
+            border-left: 3px solid #22c55e;
+            padding: 0.75rem;
+            border-radius: 0 6px 6px 0;
+            margin-bottom: 0.75rem;
+            font-size: 0.85rem;
+        }
+
+        .cert-name {
+            font-weight: 600;
+            color: #166534;
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        .cert-org {
+            color: #15803d;
+            font-size: 0.8rem;
+        }
+
+        .project-box {
+            background: #fef3c7;
+            border: 1px solid #fcd34d;
+            border-radius: 8px;
+            padding: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        .project-title {
+            font-weight: 600;
+            color: #92400e;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .project-desc {
+            font-size: 0.85rem;
+            color: #a16207;
+            line-height: 1.5;
+        }
+
+        .metric {
+            display: inline-block;
+            background: #dcfce7;
+            color: #166534;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-right: 0.3rem;
+        }
+
+        .potential-box {
+            background: #fdf4ff;
+            border-left: 3px solid #c026d3;
+            padding: 0.75rem;
+            border-radius: 0 6px 6px 0;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: #86198f;
+        }
+
+        .potential-title {
+            font-weight: 600;
+            color: #701a75;
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+
+            .header {
+                padding: 2rem 1.5rem;
+            }
+
+            .name {
+                font-size: 2rem;
+            }
+        }
+    </style>
+<base target="_blank">
+</head>
+<body>
+    <div class="cv-container">
+        <header class="header">
+            <h1 class="name">Rose Johnson</h1>
+            <div class="title">Aspiring Compensation Specialist</div>
+            <div class="contact-bar">
+                <span class="contact-item">rose.johnson@email.com</span>
+                <span class="contact-item">(312) 555-0189</span>
+                <span class="contact-item">Chicago, IL</span>
+                <span class="contact-item">linkedin.com/in/rosejohnson</span>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <div class="left-column">
+                <section class="section">
+                    <h2 class="section-title">Career Objective</h2>
+                    <div class="summary-box">
+                        Detail-oriented HR professional with <strong>2 years of analytical experience</strong> in HR coordination and data management. Proficient in advanced Excel functions (XLOOKUP, INDEX/MATCH, pivot tables) and passionate about compensation equity and data-driven decision making. Eager to leverage strong foundation in HR processes, data analysis, and cross-functional collaboration to grow as a Compensation Specialist. Committed to ensuring fair, competitive pay practices while developing expertise in total rewards and compensation strategy.
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2 class="section-title">Professional Experience</h2>
+
+                    <div class="experience-item">
+                        <div class="job-header">
+                            <div class="job-title">HR Coordinator - Data & Analytics Focus</div>
+                            <div class="job-date">Jun 2023 – Present</div>
+                        </div>
+                        <div class="company">Midwest Business Solutions, Chicago, IL (350 employees)</div>
+                        <div class="job-description">
+                            <ul>
+                                <li>Manage employee data integrity in Workday HRIS for 350 employees, ensuring <span class="metric">99.5% accuracy</span> in compensation and job classification records</li>
+                                <li>Build Excel dashboards using pivot tables, VLOOKUP/XLOOKUP, and conditional formatting to track headcount, turnover, and salary metrics for monthly leadership reports</li>
+                                <li>Support annual merit increase process by auditing employee data, calculating increase amounts, and preparing communication materials for 300+ staff</li>
+                                <li>Assist Compensation Manager with market pricing research and job description updates for 25+ requisitions annually</li>
+                                <li>Partner with HR Business Partners and Finance to resolve payroll discrepancies and ensure FLSA compliance</li>
+                                <li>Developed automated Excel tracking tool that reduced benefits enrollment processing time by <span class="metric">30%</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="job-header">
+                            <div class="job-title">HR Intern - Talent Analytics</div>
+                            <div class="job-date">Jan 2023 – May 2023</div>
+                        </div>
+                        <div class="company">Midwest Business Solutions, Chicago, IL</div>
+                        <div class="job-description">
+                            <ul>
+                                <li>Analyzed offer data and compensation trends using Excel, creating visualizations for 50+ offers that improved time-to-fill metrics</li>
+                                <li>Conducted research on competitive salary ranges for entry-level positions using free market data sources</li>
+                                <li>Supported HR team with data validation during annual performance review cycle, ensuring accurate bonus calculations</li>
+                                <li>Maintained confidential employee files and demonstrated high integrity handling sensitive compensation information</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="job-header">
+                            <div class="job-title">Administrative Assistant - Finance Department</div>
+                            <div class="job-date">Aug 2022 – Dec 2022</div>
+                        </div>
+                        <div class="company">City of Chicago Department of Finance, Chicago, IL</div>
+                        <div class="job-description">
+                            <ul>
+                                <li>Processed payroll documentation and tracked budget expenditures using Excel for department of 75 employees</li>
+                                <li>Created financial reports and summaries using pivot tables and charts for department leadership</li>
+                                <li>Managed confidential personnel and budget files with strict attention to data privacy and accuracy</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2 class="section-title">Academic Projects</h2>
+                    <div class="project-box">
+                        <div class="project-title">Compensation Structure Analysis - Capstone Project</div>
+                        <div class="project-desc">
+                            Conducted comprehensive analysis of compensation equity for fictional 500-employee company. Used Excel to model salary bands, calculate compa-ratios, and identify pay gaps by gender and department. Presented recommendations for market adjustments and grade structure revisions to faculty panel, receiving highest marks for analytical rigor and practical application.
+                        </div>
+                    </div>
+                    <div class="project-box" style="margin-top: 1rem;">
+                        <div class="project-title">HR Metrics Dashboard</div>
+                        <div class="project-desc">
+                            Designed interactive Excel dashboard tracking key HR metrics (turnover, cost-per-hire, time-to-fill) using advanced formulas, data validation, and dynamic charts. Tool used by career services office to advise 200+ business students on job market trends.
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="right-column">
+                <section class="section">
+                    <h2 class="section-title">Core Skills</h2>
+                    <div class="skills-grid">
+                        <span class="skill-tag highlight">Microsoft Excel</span>
+                        <span class="skill-tag highlight">Data Analysis</span>
+                        <span class="skill-tag highlight">HRIS (Workday)</span>
+                        <span class="skill-tag">Pivot Tables</span>
+                        <span class="skill-tag">XLOOKUP/INDEX-MATCH</span>
+                        <span class="skill-tag">Compensation Research</span>
+                        <span class="skill-tag">Job Classification</span>
+                        <span class="skill-tag">FLSA Compliance</span>
+                        <span class="skill-tag">Data Visualization</span>
+                        <span class="skill-tag">Cross-functional Collaboration</span>
+                        <span class="skill-tag">Confidentiality</span>
+                        <span class="skill-tag">Process Improvement</span>
+                    </div>
+
+                    <div class="potential-box">
+                        <span class="potential-title">Growth Trajectory</span>
+                        Eager to expand expertise in compensation surveys (Mercer, Korn Ferry), advanced job evaluation frameworks, and global compensation practices. Quick learner with demonstrated ability to master complex Excel functions and HR systems independently.
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2 class="section-title">Technical Proficiencies</h2>
+                    <div style="font-size: 0.9rem; color: #475569; line-height: 1.8;">
+                        <strong>Advanced Excel:</strong> Complex formulas, PivotTables, Power Query, VBA basics, data modeling, scenario analysis, conditional formatting<br><br>
+                        <strong>HR Systems:</strong> Workday, ADP Workforce Now (basic), SAP SuccessFactors (familiar)<br><br>
+                        <strong>Analytics:</strong> Tableau (beginner), Power BI (beginner), SQL (learning)<br><br>
+                        <strong>Microsoft Office:</strong> Word, PowerPoint, Outlook, SharePoint
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2 class="section-title">Education</h2>
+                    <div class="education-item">
+                        <div class="degree">Bachelor of Science in Human Resource Management</div>
+                        <div class="school">DePaul University, Chicago, IL<br>Graduated: June 2023<br>GPA: 3.6/4.0</div>
+                    </div>
+                    <div class="education-item">
+                        <div class="degree">Relevant Coursework</div>
+                        <div class="school" style="font-size: 0.85rem; color: #64748b;">
+                            Compensation & Benefits Design, HR Analytics, Employment Law, Labor Relations, Business Statistics, Organizational Behavior, Finance Fundamentals
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2 class="section-title">Certifications & Training</h2>
+                    <div class="cert-item">
+                        <span class="cert-name">Excel for HR Professionals</span>
+                        <span class="cert-org">LinkedIn Learning, 2024</span>
+                    </div>
+                    <div class="cert-item">
+                        <span class="cert-name">HR Data Analytics Certificate</span>
+                        <span class="cert-org">Coursera (University of Michigan), 2023</span>
+                    </div>
+                    <div class="cert-item">
+                        <span class="cert-name">SHRM-CP (In Progress)</span>
+                        <span class="cert-org">Expected Dec 2025</span>
+                    </div>
+                    <div class="cert-item">
+                        <span class="cert-name">Fundamentals of Compensation</span>
+                        <span class="cert-org">WorldatWork Online, 2024</span>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2 class="section-title">Key Strengths</h2>
+                    <div style="font-size: 0.9rem; color: #475569; line-height: 1.8;">
+                        • <strong>Analytical Mindset:</strong> Love investigating data discrepancies and finding patterns<br><br>
+                        • <strong>Integrity:</strong> Trusted with confidential compensation and employee data<br><br>
+                        • <strong>Communication:</strong> Skilled at explaining HR processes to employees at all levels<br><br>
+                        • <strong>Detail-Oriented:</strong> 99.5% data accuracy rate in current role<br><br>
+                        • <strong>Adaptability:</strong> Thrive in dynamic environments with shifting priorities
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
